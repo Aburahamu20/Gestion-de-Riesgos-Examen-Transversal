@@ -1,0 +1,9 @@
+.env
+*.key
+*.pem
+.DS_Store
+Thumbs.db
+.vscode/
+*.bak
+*.tmp
+*-backup*
